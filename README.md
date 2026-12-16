@@ -3,6 +3,8 @@
 <h2>👨‍💻 IT Projects:</h2>
 
   <b>Network File Share Ticketing Lab (https://github.com/LaurenBethly/Network-File-Shares-Troubleshooting
+ <b>Software Services Ticketing Lab 
+  
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 SIEM Lab (https://github.com/laurenbethly
