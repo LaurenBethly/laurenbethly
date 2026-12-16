@@ -2,9 +2,9 @@
 
 <h2>👨‍💻 IT Projects:</h2>
 
-  <b>Network File Share Ticketing Lab (https://github.com/LaurenBethly/Network-File-Shares-Troubleshooting
+  <b>Network File Share Ticketing Lab https://github.com/LaurenBethly/Network-File-Shares-Troubleshooting
 
- <b>Software Services Ticketing Lab 
+ <b>Software Services Ticketing Lab https://github.com/LaurenBethly/Software-Services-Ticket-Troubleshooting
   
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
