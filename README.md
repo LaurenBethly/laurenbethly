@@ -3,6 +3,7 @@
 <h2>👨‍💻 IT Projects:</h2>
 
   <b>Network File Share Ticketing Lab (https://github.com/LaurenBethly/Network-File-Shares-Troubleshooting
+
  <b>Software Services Ticketing Lab 
   
 
